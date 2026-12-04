@@ -1,0 +1,47 @@
+# Edit this file to change what the morning brief covers. No code changes needed.
+
+delivery:
+  save_to_repo: true            # writes briefs/YYYY-MM-DD.md
+  email: true                   # sends via Gmail connector
+  email_to: "YOUR_EMAIL_HERE"   # <-- fill in
+  subject_prefix: "Morning Brief"
+
+schedule_note: "Weekdays ~7:00am local (see README)"
+
+macro:
+  topics:
+    - Fed / central bank policy and rate expectations
+    - Treasury yields, curve shape, credit spreads (IG and HY)
+    - Inflation, jobs, GDP data releases (and what's on today's calendar)
+    - Major geopolitical / market-moving headlines
+
+recruiting_tracks:
+  - name: DCM (Debt Capital Markets)
+    watch: [IG and HY new issue volume, notable deals priced, issuance outlook, bank league tables]
+  - name: LevFin
+    watch: [leveraged loan and HY market tone, LBO financings, repricings, default/distress headlines, private credit competition]
+  - name: Fixed Income (S&T / Rates / Credit)
+    watch: [rates moves and drivers, spread levels, flows, desk hiring or restructuring news]
+
+club_sector:
+  name: Healthcare (club group)
+  watch: [FDA approvals and calendar, large pharma/biotech M&A, healthcare policy and drug pricing, healthcare debt issuance, earnings of large caps]
+
+network_watchlist:
+  # Firms where you have contacts. Brief surfaces firm news + industry news
+  # you can use as a conversation opener. Edit freely.
+  - firm: RBC Capital Markets
+    focus: [DCM, insurance coverage / insurance desk]
+  - firm: Ares (Ares Wealth Management / Ares Management)
+    focus: [wealth management products, private credit, insurance-related capital]
+    note: "Confirm exact entity; search both Ares Wealth Management and parent Ares Management."
+  - firm: SMBC (SMBC Nikko / SMBC Group)
+    focus: [DCM, US capital markets expansion]
+  - firm: "Insurance fixed income issuer(s)"
+    focus: [insurer debt issuance, ratings actions, life/annuity credit, private credit allocation]
+    names: []   # <-- add specific issuers (e.g. the insurer your contact works at)
+
+format:
+  max_words: 900
+  tone: concise, skimmable, bullets, numbers over adjectives
+  always_include_sources: true
