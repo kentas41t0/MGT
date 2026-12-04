@@ -37,7 +37,7 @@ network_watchlist:
     note: "Search both Ares Wealth Management and parent Ares Management."
   - firm: SMBC (SMBC Nikko / SMBC Group)
     focus: [DCM, US capital markets expansion]
-  - firm: Jackson Financial (NYSE: JXN)
+  - firm: "Jackson Financial (NYSE: JXN)"
     focus: [insurer debt issuance, ratings actions, life/annuity credit, private credit allocation, earnings]
     names: [Jackson Financial, Jackson National Life]
   - firm: "Insurance fixed income issuers (industry)"
@@ -47,3 +47,16 @@ format:
   max_words: 900
   tone: concise, skimmable, bullets, numbers over adjectives
   always_include_sources: true
+
+sources:
+  # Primary sources fetched by scripts/fetch_sources.py (hosts must be on the environment allowlist)
+  wsj_rss:   # public headlines only; WSJ full text is paywalled and is NOT fetched
+    Markets: https://feeds.content.dowjones.io/public/rss/RSSMarketsMain
+    Business: https://feeds.content.dowjones.io/public/rss/WSJcomUSBusiness
+    World: https://feeds.content.dowjones.io/public/rss/RSSWorldNews
+  sec_filers:
+    - {name: Jackson Financial, cik: 1822993}
+    - {name: Ares Management Corp, cik: 1176948}
+  wsj_newsletters_in_gmail:
+    enabled: true   # agent reads WSJ newsletters already in your inbox (see README)
+    gmail_query: "from:(wsj.com OR dowjones.com) newer_than:2d"   # e.g. "The 10-Point" daily newsletter
