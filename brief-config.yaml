@@ -3,7 +3,7 @@
 delivery:
   save_to_repo: true            # writes briefs/YYYY-MM-DD.md
   email: true                   # sends via Gmail connector
-  email_to: "YOUR_EMAIL_HERE"   # <-- fill in
+  email_to: "kenta.saito22@gmail.com"
   subject_prefix: "Morning Brief"
 
 schedule_note: "Weekdays ~7:00am local (see README)"
@@ -34,12 +34,14 @@ network_watchlist:
     focus: [DCM, insurance coverage / insurance desk]
   - firm: Ares (Ares Wealth Management / Ares Management)
     focus: [wealth management products, private credit, insurance-related capital]
-    note: "Confirm exact entity; search both Ares Wealth Management and parent Ares Management."
+    note: "Search both Ares Wealth Management and parent Ares Management."
   - firm: SMBC (SMBC Nikko / SMBC Group)
     focus: [DCM, US capital markets expansion]
-  - firm: "Insurance fixed income issuer(s)"
-    focus: [insurer debt issuance, ratings actions, life/annuity credit, private credit allocation]
-    names: []   # <-- add specific issuers (e.g. the insurer your contact works at)
+  - firm: Jackson Financial (NYSE: JXN)
+    focus: [insurer debt issuance, ratings actions, life/annuity credit, private credit allocation, earnings]
+    names: [Jackson Financial, Jackson National Life]
+  - firm: "Insurance fixed income issuers (industry)"
+    focus: [life/annuity issuer debt issuance, ratings actions, private credit allocation]
 
 format:
   max_words: 900
